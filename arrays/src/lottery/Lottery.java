@@ -4,7 +4,7 @@ import java.util.HashSet;
 import java.util.Scanner;
 import java.util.Set;
 
-public class Lotto {
+public class Lottery {
     public static Set<Integer> getNumbersFromConsole() {
         System.out.println("Please enter 5 numbers:");
         Set<Integer> numbersFromConsole = new HashSet<>();
