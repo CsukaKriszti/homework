@@ -1,0 +1,244 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="c0bbdeb5-f30d-4268-b62b-515e4a39a7af" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/arrays/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/arrays/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/arrays/.idea/misc.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/arrays/.idea/modules.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/arrays/.idea/vcs.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/arrays/arrays.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/arrays/src/AlgorithmicPractice.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/arrays/src/AlgorithmicPracticeTests.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/arrays/src/AlgorithmicTasks/Task16.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/arrays/src/ArrayFun.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/arrays/src/ArrayFunTests.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/arrays/src/BigTasksPracticePalindrome.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/arrays/src/BigTasksPracticeTribonacci.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/arrays/src/BinarySearch.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/arrays/src/CalculateTip.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/arrays/src/CalculateTipTest.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/arrays/src/CollatzSequence.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/arrays/src/CollatzSequenceTests.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/arrays/src/ExamPracticeLargeFirstTask.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/arrays/src/ExamPracticeLargeFirstTaskTests.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/arrays/src/ExamPracticeLargeSecondTask.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/arrays/src/ExamPracticeLargeSecondTaskTests.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/arrays/src/ExamPracticeLargeThirdTask.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/arrays/src/ExamPracticeLargeThirdTaskTests.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/arrays/src/ExamPracticeMediumTasks.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/arrays/src/ExamPracticeMediumTasksTests.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/arrays/src/ExamPracticeSmallTasks.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/arrays/src/ExamPracticeSmallTasksTests.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/arrays/src/HeavenlyNumber.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/arrays/src/HonapNapjai.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/arrays/src/KrisztiFifthTask.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/arrays/src/KrisztiFifthTaskTests.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/arrays/src/KrisztiFirstTask.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/arrays/src/KrisztiFourthTask.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/arrays/src/KrisztiFourthTaskTests.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/arrays/src/KrisztiSecondTask.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/arrays/src/KrisztiThirdTask.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/arrays/src/KrisztiThirdTaskTests.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/arrays/src/Main.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/arrays/src/MethodPractice2.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/arrays/src/MethodPractice2Tests.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/arrays/src/MethodsPractice.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/arrays/src/MethodsPracticeTests.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/arrays/src/NumberConverter.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/arrays/src/PrimeFactorization.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/arrays/src/PrimeFactorizationPlus.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/arrays/src/PrimeFactorizationPlusTests.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/arrays/src/PrimeFactorizationTests.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/arrays/src/PrimeLister.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/arrays/src/PrimeListerTests.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/arrays/src/RecamansSequence.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/arrays/src/RecamansSequenceCleanUp.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/arrays/src/RecamansSequenceCleanUpTests.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/arrays/src/RecamansSequenceTests.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/arrays/src/SieveOfEratosthenes.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/arrays/src/SmallTasksPractice1.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/arrays/src/SmallTasksPractice2.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/arrays/src/SmallTasksPractice3.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/arrays/src/SmallTasksPractice4.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/arrays/src/SmallTasksPractice5.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/arrays/src/SquareNumberLister.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/arrays/src/SquareNumberListerTests.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/arrays/src/StrangePolynomialSum.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/arrays/src/StrangePolynomialSumTests.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/arrays/src/StringSmallExercises.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/arrays/src/StringSmallExercisesTests.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/arrays/src/StrongNumbers.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/arrays/src/StrongNumbersTests.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/arrays/src/SumOfPerfectSquares.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/arrays/src/SumOfPerfectSquaresTests.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/arrays/src/bigTasksPractice/Main.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/arrays/src/bigTasksPractice/Palindrome.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/arrays/src/bigTasksPractice/Tribonacci.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/arrays/src/carRentalSystem/Brand.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/arrays/src/carRentalSystem/Car.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/arrays/src/carRentalSystem/Main.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/arrays/src/carRentalSystem/RentalSystem.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/arrays/src/carRentalSystem/Vehicle.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/arrays/src/carRentalSystem/carRentalSystemTest.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/arrays/src/csvParsingInputSanitization/CSVParser.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/arrays/src/csvParsingInputSanitization/Employee.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/arrays/src/csvParsingInputSanitization/InputValidator.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/arrays/src/csvParsingInputSanitization/Main.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/arrays/src/homework/AlternatingCalculations.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/arrays/src/homework/BasicAlgorithms.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/arrays/src/homework/FirstLoop.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/arrays/src/homework/FizzBuzz.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/arrays/src/homework/LoopsBasicTasks1.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/arrays/src/homework/LoopsBasicTasks2.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/arrays/src/homework/MethodsPractice.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/arrays/src/lottery/Lottery.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/arrays/src/lottery/Main.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/arrays/src/occupations/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/arrays/src/occupations/.idea/misc.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/arrays/src/occupations/.idea/modules.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/arrays/src/occupations/.idea/vcs.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/arrays/src/occupations/Chef.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/arrays/src/occupations/Gender.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/arrays/src/occupations/Main.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/arrays/src/occupations/Person.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/arrays/src/occupations/occupations.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/arrays/src/shapes/Circle.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/arrays/src/shapes/CircleTest.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/arrays/src/shapes/Hexagon.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/arrays/src/shapes/HexagonTest.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/arrays/src/shapes/Main.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/arrays/src/shapes/Rectangle.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/arrays/src/shapes/RectangleTest.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/arrays/src/shapes/Shape.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/arrays/src/shapes/Triangle.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/arrays/src/shapes/TriangleTest.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/arrays/src/videoGameStore/Customer.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/arrays/src/videoGameStore/Game.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/arrays/src/videoGameStore/Store.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/arrays/src/videoGameStore/StoreApp.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/csuka_krisztina/src/FifthTask.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/csuka_krisztina/src/FifthTaskTest.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/csuka_krisztina/src/FirstTask.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/csuka_krisztina/src/FourthTask.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/csuka_krisztina/src/FourthTaskTest.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/csuka_krisztina/src/SecondTask.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/csuka_krisztina/src/ThirdTask.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/homework/src/StrangePolynomialSum.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/introduction2/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/introduction2/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/introduction2/.idea/misc.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/introduction2/.idea/modules.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/introduction2/introduction2.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/introduction2/src/Main.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/introduction2/src/SmallTasks.java" beforeDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_BRANCH_BY_REPOSITORY">
+      <map>
+        <entry key="$PROJECT_DIR$" value="master" />
+      </map>
+    </option>
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;CsukaKriszti&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/CsukaKriszti/homework.git&quot;,
+    &quot;accountId&quot;: &quot;ea22f0f0-ff3d-460c-a3e4-c1f4b685a06d&quot;
+  }
+}</component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 3
+}</component>
+  <component name="ProjectId" id="35LBGlQlVJTtgvfR8wl8mycjtvO" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.Main.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.MCP Project settings loaded": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "git-widget-placeholder": "feature/REFLECTION-259",
+    "junie.onboarding.icon.badge.shown": "true",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "C:/learning/reflection",
+    "project.structure.last.edited": "Modules",
+    "project.structure.proportion": "0.15",
+    "project.structure.side.proportion": "0.2",
+    "settings.editor.selected.configurable": "preferences.lookFeel",
+    "to.speed.mode.migration.done": "true"
+  }
+}]]></component>
+  <component name="RunManager">
+    <configuration name="Main" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="ui.Main" />
+      <module name="car-rental-system" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="ui.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration default="true" type="JetRunConfigurationType">
+      <module name="interfaces" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration default="true" type="KotlinStandaloneScriptRunConfigurationType">
+      <module name="interfaces" />
+      <option name="filePath" />
+      <method v="2" />
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Application.Main" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-26cb7f24e5b0-intellij.indexing.shared.core-IU-253.29346.240" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="c0bbdeb5-f30d-4268-b62b-515e4a39a7af" name="Changes" comment="" />
+      <created>1762879378001</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1762879378001</updated>
+    </task>
+    <servers />
+  </component>
+</project>
